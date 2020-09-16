@@ -1,0 +1,163 @@
+# To Do List for HeliFlight Configurator 10.7.x
+
+This is a list of items that urgently need attention in Heliflight Configurator.
+
+This Heliflight Configurator was recently forked from BF Configurator 10.7.1, and most
+things are still more compatible with Betaflight than Heliflight.
+
+The adaption work should start with removing all features that do not exist
+in Heliflight. 
+
+Another large chunk of work is to replace Betaflight name and images/logos
+with the Heliflight equivalents.
+
+
+## Features to be removed
+
+- All camera related features
+  - VTX tab and all references to VTX config
+  - FpvCamAngle
+  - TRAMP
+  - SMARTAUDIO
+  - GIMBAL
+  - CAMSTAB
+  - RCDEVICE
+
+- ANTI_GRAVITY
+- LAUNCH CONTROL
+- TRANSPONDER
+- DASHBOARD
+- FEATURE_3D
+- RUNAWAY_TAKEOFF
+- YAW_SPIN_RECOVERY
+- INTEGRATED_YAW
+- CRASH_RECOVERY
+- THROTTLE_BOOST
+- THROTTLE_CORRECTION
+- DYN_IDLE
+- AIRMODE
+- D_MIN
+- TPA_MODE
+- Yaw PID integral boost
+- level_race_mode
+
+
+## Changes vs. Configurator Tabs
+
+### Setup
+
+- Always show heli image
+- Add a button to enable Mass Storage mode
+
+### Ports
+
+Mostly ok.
+
+### Configuration
+
+- Remove Mixer box
+- Remove MOTOR_STOP in ESC/Motor Features
+- Move Craft Name on the top
+- Remove Camera box
+- Other Features:
+  - Remove SERVO_TILT
+  - Remove DISPLAY
+  - Remove CHANNEL_FORWARDING
+  - Remove AIRMODE
+  - Add FREQ_SENSOR
+  - Add RPM_FILTER
+- Remove 3D mode box
+- Beeper Configuration:
+  - Remove CRASH_FLIP
+  - Remove CAM_CONNECTION_OPEN
+  - Remove CAM_CONNECTION_CLOSE
+
+### Power & Battery
+
+Mostly ok.
+
+### Failsafe
+
+Mostly ok.
+
+### PID Tuning
+
+- PID Profile Settings
+  - PID Controller Settings
+    - Remove Throttle Boost
+    - Remove Dynamic Idle Value
+    - Remove Vbat PID Compensation
+    - Remove Integrated Yaw
+    - Remove D Min
+    - Remove Anti Gravity
+- Filter Settings
+  - Gyro RPM Filter => FIX to work with HF
+
+
+### Receiver
+
+- Remove 3D Throttle Deadband
+
+- Preview: use heli image
+
+
+### Modes
+
+- Rename ANGLE mode to RESCUE
+
+### Adjustments
+
+- Check channel assignment
+
+### Servos
+
+- Combine with motors
+
+### Motors
+
+- Show motor output on the graph
+
+- Add another graph for servo output
+
+- Show max 2 motors
+
+- Show 8 servos
+
+- Add servo override (just like motors)
+
+- Move the Arming box separate
+
+- Add servo config from Servos tab
+
+
+### Video Transmitter
+
+- Remove the Tab
+
+
+### Sensors
+
+Mostly ok.
+
+
+## Tethered Logging
+
+Mostly Ok
+
+### Blackbox
+
+- Fix the debug mode names
+
+
+### CLI
+
+Mostly ok.
+
+
+## New Features
+
+- All reference to Betaflight moved or changed to HeliFlight
+- Access to Heliflight online firmware files 
+- RPM-filter config
+- Governor config
+
