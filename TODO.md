@@ -140,13 +140,13 @@ Mostly ok.
 Mostly ok.
 
 
-## Tethered Logging
+### Tethered Logging
 
 Mostly Ok
 
 ### Blackbox
 
-- Fix the debug mode names
+- Fix the debug mode names (see firmware build/debug.h)
 
 
 ### CLI
@@ -154,7 +154,7 @@ Mostly Ok
 Mostly ok.
 
 
-## New Features
+## Changes / New Features
 
 - All reference to Betaflight moved or changed to HeliFlight
 - Access to Heliflight online firmware files 
