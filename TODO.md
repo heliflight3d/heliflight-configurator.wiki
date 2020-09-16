@@ -40,13 +40,14 @@ with the Heliflight equivalents.
 - TPA_MODE
 - Yaw PID integral boost
 - level_race_mode
+- Turtle mode
 
 
 ## Changes vs. Configurator Tabs
 
 ### Setup
 
-- Always show heli image
+- Always show heli image - we need a model and likely an upgrade to three.js
 - Add a button to enable Mass Storage mode
 
 ### Ports
