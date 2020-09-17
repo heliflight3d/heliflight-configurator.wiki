@@ -170,4 +170,7 @@ Mostly ok.
 - Swashplate config
 - Heli setup procedure - this needs more planning
 - Swash leveling procedure using P.I's technique: https://www.youtube.com/watch?v=fGcu8SjIab4
-
+-   Collective tab should have a field to input measured blade length (bolt hole to tip)
+-   Collective tab should have a field to input maximum desired collective pitch
+-   Collective tab should then calculate blade deflection measurement between blade tips for both the maximum desired collective and a "reference" collective setting (perhaps 8 degrees?)
+-   Collective tab should have two sliders that the user can adjust:  one slider will set maximum collective, the other will adjust reference collective  (TBD what these sliders will adjust in the settings.... probably mixscale for one and ??? for the other).
