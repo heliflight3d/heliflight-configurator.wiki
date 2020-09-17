@@ -169,4 +169,5 @@ Mostly ok.
 - Governor config
 - Swashplate config
 - Heli setup procedure - this needs more planning
+- Swash leveling procedure using P.I's technique: https://www.youtube.com/watch?v=fGcu8SjIab4
 
