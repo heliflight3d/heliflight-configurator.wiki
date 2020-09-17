@@ -5,8 +5,8 @@ This is a list of items that urgently need attention in Heliflight Configurator.
 This Heliflight Configurator was recently forked from BF Configurator 10.7.1, and most
 things are still more compatible with Betaflight than Heliflight.
 
-The adaption work should start with removing all features that do not exist
-in Heliflight. 
+The adaptation work should start with removing all features that do not exist
+in Heliflight.
 
 Another large chunk of work is to replace Betaflight name and images/logos
 with the Heliflight equivalents.
@@ -128,6 +128,11 @@ Mostly ok.
 
 - Move the Arming box separate
 
+- Split Arming and motor and servo control into separate toggles
+  - Arming toggle allows arming the heli while the configurator is connected
+  - Motor control toggle allows controlling the motors when the heli is not armed
+  - Servo control toggle allows controlling the servos when the heli is not armed
+
 - Add servo config from Servos tab
 
 
@@ -145,6 +150,7 @@ Mostly ok.
 
 Mostly Ok
 
+
 ### Blackbox
 
 - Fix the debug mode names (see firmware build/debug.h)
@@ -157,8 +163,10 @@ Mostly ok.
 
 ## Changes / New Features
 
-- All reference to Betaflight moved or changed to HeliFlight
+- All reference to Betaflight removed or changed to HeliFlight
 - Access to Heliflight online firmware files 
 - RPM-filter config
 - Governor config
+- Swashplate config
+- Heli setup procedure - this needs more planning
 
