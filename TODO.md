@@ -104,11 +104,12 @@ Mostly ok.
 
 ### Modes
 
-- Rename ANGLE mode to RESCUE
+- Rename ANGLE mode to RESCUE - Done in firmware
 
 ### Adjustments
 
 - Check channel assignment
+- Remove OSD Profile Selection
 
 ### Servos
 
