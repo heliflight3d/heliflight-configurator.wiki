@@ -105,7 +105,7 @@ Mostly ok.
 
 - Remove 3D Throttle Deadband
 
-- Preview: goodbye to Donald Duck
+- Preview: Donald Duck...
 
 
 ### Modes
@@ -121,38 +121,25 @@ Mostly ok.
 ### Servos
 
 - Remove channel forwarding boxes
-
 - Add Frequency limit parameter
-
 - Add servo trim parameter
-
 - Change rate from -100..100 to -1000..1000
-
 - Change the rate dropdown to a number entry field with up/down arrows
-
 - Add a checkbox for reversal (instead of dropdown)
-
 - Move into Motors tab
 
 ### Motors
 
 - Show motor output on the graph
-
 - Add another graph for servo output
-
 - Show max 2 motors
-
 - Show 8 servos
-
 - Add servo override (just like motors)
-
 - Move the Arming box separate
-
 - Split Arming and motor and servo control into separate toggles
   - Arming toggle allows arming the heli while the configurator is connected
   - Motor control toggle allows controlling the motors when the heli is not armed
   - Servo control toggle allows controlling the servos when the heli is not armed
-
 - Add servo config from Servos tab
 
 
