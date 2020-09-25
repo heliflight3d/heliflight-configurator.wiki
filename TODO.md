@@ -64,9 +64,9 @@ Mostly ok.
 - Put Craft Name on the top
 - ~~Remove Camera box~~
 - Match features with the firmware
-  - Remove SERVO_TILT
-  - Remove DISPLAY
-  - Remove CHANNEL_FORWARDING
+  - ~~Remove SERVO_TILT~~
+  - ~~Remove DISPLAY~~
+  - ~~Remove CHANNEL_FORWARDING~~
   - ~~Remove AIRMODE~~
   - Add FREQ_SENSOR
   - Add RPM_FILTER
@@ -145,7 +145,7 @@ Mostly ok.
 
 ### Video Transmitter
 
-- Remove the Tab
+- ~~Remove the Tab~~
 
 
 ### Sensors
