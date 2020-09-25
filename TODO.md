@@ -72,6 +72,7 @@ Mostly ok.
   - Remove CRASH_FLIP
   - Remove CAM_CONNECTION_OPEN
   - Remove CAM_CONNECTION_CLOSE
+- Motor poles: Add field for second motor
 
 ### Power & Battery
 
