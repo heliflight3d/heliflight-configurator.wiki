@@ -47,8 +47,11 @@ with the Heliflight equivalents.
 
 ### Setup
 
-- Always show heli image - we need a model and likely an upgrade to three.js
+- ~~Always show heli image - we need a model and likely an upgrade to three.js~~
+- Replace Donald Duck with Henry Helicopter
 - Add a button to enable Mass Storage mode
+- Eventually:
+  - Add a button for heli config wizard
 
 ### Ports
 
@@ -56,18 +59,18 @@ Mostly ok.
 
 ### Configuration
 
-- Remove Mixer box
-- Remove MOTOR_STOP in ESC/Motor Features
-- Move Craft Name on the top
-- Remove Camera box
-- Other Features:
+- ~~Remove Mixer box~~
+- ~~Remove MOTOR_STOP in ESC/Motor Features~~
+- Put Craft Name _back_ on the top
+- ~~Remove Camera box~~
+- Match features with the firmware
   - Remove SERVO_TILT
   - Remove DISPLAY
   - Remove CHANNEL_FORWARDING
-  - Remove AIRMODE
+  - ~~Remove AIRMODE~~
   - Add FREQ_SENSOR
   - Add RPM_FILTER
-- Remove 3D mode box
+- ~~Remove 3D mode box~~
 - Beeper Configuration:
   - Remove CRASH_FLIP
   - Remove CAM_CONNECTION_OPEN
