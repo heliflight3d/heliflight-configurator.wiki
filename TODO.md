@@ -61,7 +61,7 @@ Mostly ok.
 
 - ~~Remove Mixer box~~
 - ~~Remove MOTOR_STOP in ESC/Motor Features~~
-- Put Craft Name _back_ on the top
+- Put Craft Name on the top
 - ~~Remove Camera box~~
 - Match features with the firmware
   - Remove SERVO_TILT
@@ -72,9 +72,9 @@ Mostly ok.
   - Add RPM_FILTER
 - ~~Remove 3D mode box~~
 - Beeper Configuration:
-  - Remove CRASH_FLIP
-  - Remove CAM_CONNECTION_OPEN
-  - Remove CAM_CONNECTION_CLOSE
+  - ~~Remove CRASH_FLIP~~
+  - ~~Remove CAM_CONNECTION_OPEN~~
+  - ~~Remove CAM_CONNECTION_CLOSE~~
 - Motor poles: Add field for second motor
 
 ### Power & Battery
