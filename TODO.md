@@ -103,7 +103,7 @@ Mostly ok.
 
 ### Receiver
 
-- Remove 3D Throttle Deadband
+- ~~Remove 3D Throttle Deadband~~
 
 - Preview: Donald Duck...
 
