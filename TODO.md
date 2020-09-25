@@ -89,26 +89,29 @@ Mostly ok.
 
 - PID Profile Settings
   - PID Controller Settings
-    - Remove Throttle Boost
-    - Remove Dynamic Idle Value
-    - Remove Vbat PID Compensation
-    - Remove Integrated Yaw
-    - Remove D Min
-    - Remove Anti Gravity
+    - Remove Cell Count in Motor Output
+    - ~~Remove Throttle Boost~~
+    - ~~Remove Dynamic Idle Value~~
+    - ~~Remove Vbat PID Compensation~~
+    - ~~Remove Integrated Yaw~~
+    - ~~Remove D Min~~
+    - ~~Remove Anti Gravity~~
 - Filter Settings
-  - Gyro RPM Filter => FIX to work with HF
+  - Remove Gyro RPM Filter box
+  - Add Advnaced Gyro RPM Filter box
 
 
 ### Receiver
 
 - Remove 3D Throttle Deadband
 
-- Preview: use heli image
+- Preview: goodbye to Donald Duck
 
 
 ### Modes
 
-- Rename ANGLE mode to RESCUE - Done in firmware
+- Mostly ok
+
 
 ### Adjustments
 
@@ -117,7 +120,19 @@ Mostly ok.
 
 ### Servos
 
-- Combine with motors
+- Remove channel forwarding boxes
+
+- Add Frequency limit parameter
+
+- Add servo trim parameter
+
+- Change rate from -100..100 to -1000..1000
+
+- Change the rate dropdown to a number entry field with up/down arrows
+
+- Add a checkbox for reversal (instead of dropdown)
+
+- Move into Motors tab
 
 ### Motors
 
