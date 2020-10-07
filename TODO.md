@@ -89,7 +89,7 @@ Mostly ok.
 
 - PID Profile Settings
   - PID Controller Settings
-    - Remove Cell Count in Motor Output
+    - ~~Remove Cell Count in Motor Output~~
     - ~~Remove Throttle Boost~~
     - ~~Remove Dynamic Idle Value~~
     - ~~Remove Vbat PID Compensation~~
