@@ -52,6 +52,7 @@ with the Heliflight equivalents.
 - Add a button to enable Mass Storage mode
 - Eventually:
   - Add a button for heli config wizard
+  - Add cell count and battery type field (LiPo / Li-Ion), informational but useful for volt per cell telemetry
 
 ### Ports
 
