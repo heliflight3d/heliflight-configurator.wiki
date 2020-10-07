@@ -61,7 +61,7 @@ Mostly ok.
 
 - ~~Remove Mixer box~~
 - ~~Remove MOTOR_STOP in ESC/Motor Features~~
-- Put Craft Name on the top
+- ~~Put Craft Name on the top~~
 - ~~Remove Camera box~~
 - Match features with the firmware
   - ~~Remove SERVO_TILT~~
